@@ -253,12 +253,14 @@
 <li class="toctree-l1 has-children"><a class="reference internal" href="examples/index.html">Examples</a><input aria-label="Toggle navigation of Examples" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="examples/apyfloat.html">APyFloat</a></li>
 <li class="toctree-l2"><a class="reference internal" href="examples/apyfixed.html">APyFixed</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/single_precision_inner_product.html">How long can an 8-bit inner product be in single precision?</a></li>
 <li class="toctree-l2"><a class="reference internal" href="examples/numpy_integration.html">NumPy integration</a></li>
 <li class="toctree-l2"><a class="reference internal" href="examples/approximate_multiplication.html">Approximate floating-point multiplication</a></li>
 <li class="toctree-l2"><a class="reference internal" href="examples/ode_solver.html">Floating-point ODE solver</a></li>
 <li class="toctree-l2"><a class="reference internal" href="examples/vectorrotation.html">Fixed-point vector rotation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="examples/reciprocal_lookup.html">Reciprocal lookup table</a></li>
 <li class="toctree-l2"><a class="reference internal" href="examples/test_fp8_mul.html">cocotb integration</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples/binary64_fixed_point.html">Rounding fixed-point results after binary64 arithmetic</a></li>
 <li class="toctree-l2"><a class="reference internal" href="examples/ldlt_matrix_inversion.html">LDLT matrix inversion</a></li>
 </ul>
 </li>
@@ -348,6 +350,8 @@ the source storage width.</p></li>
 <li><p>Bug where fixed-point rounding can cause overflow if the number of bits
 are exactly a multiple of the limb size. In turn, an overflow bug in
 <code class="docutils literal notranslate"><span class="pre">from_float</span></code> for binary64 floating-point is fixed (#1043).</p></li>
+<li><p>Conversion of the minimum signed 64-bit fixed-point value to Python floats
+and NumPy arrays.</p></li>
 <li><p>Proper nesting using multiple levels of APyTypes contexts.</p></li>
 <li><p>Utility functions <code class="docutils literal notranslate"><span class="pre">fp</span></code> and <code class="docutils literal notranslate"><span class="pre">fx</span></code> automatically detect complex-valued arrays.</p></li>
 <li><p>Correct output bias for logical operations on <code class="docutils literal notranslate"><span class="pre">APyFloat</span></code>.</p></li>
