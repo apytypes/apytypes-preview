@@ -331,18 +331,24 @@ and this project adheres to <a class="reference external" href="https://semver.o
 <li><p>Iterators for complex arrays.</p></li>
 <li><p>Extract bits for <code class="docutils literal notranslate"><span class="pre">APyFixed</span></code> and <code class="docutils literal notranslate"><span class="pre">APyFloat</span></code> using “HDL-style”, inclusive,
 MSB-first indexing.</p></li>
-<li><p>SIMD for single-limb fixed-point complex array multiplication and division.</p></li>
+<li><p>Performance improvements for several operations, especially fixed-point
+casting, many division variants, and complex-value fixed-point array operations.</p></li>
 <li><p>Many creation functions have a <code class="docutils literal notranslate"><span class="pre">spec</span></code> argument where one can provide an <code class="docutils literal notranslate"><span class="pre">APy*</span></code>
 object that the new object will inherit all properties (number of bits etc) from.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">next_up</span></code> and <code class="docutils literal notranslate"><span class="pre">next_down</span></code> for real fixed-point scalars and real arrays.</p></li>
 <li><p>Utility function <code class="docutils literal notranslate"><span class="pre">nextafter</span></code> for real arrays.</p></li>
 <li><p>Direct assignment of Python numeric types to APyTypes arrays.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">__int__</span></code> and <code class="docutils literal notranslate"><span class="pre">__trunc__</span></code> for <code class="docutils literal notranslate"><span class="pre">APyFixed</span></code> and <code class="docutils literal notranslate"><span class="pre">APyFloat</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">get_fixed_quantization_mode</span></code> and <code class="docutils literal notranslate"><span class="pre">get_fixed_overflow_mode</span></code> to inspect the
+active fixed-point cast settings (#1113).</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">__bool__</span></code> for all real and complex scalars.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">all</span></code> and <code class="docutils literal notranslate"><span class="pre">any</span></code> for all array types.</p></li>
 </ul>
 </section>
 <section id="fixed">
 <h3>Fixed<a class="headerlink" href="#fixed" title="Link to this heading">¶</a></h3>
 <ul class="simple">
+<li><p>Creation of floating-point scalars and arrays from large negative Python integers.</p></li>
 <li><p>Wrapped fixed-point casts from multi-limb sources now store the correct signed
 value.</p></li>
 <li><p>Fixed-point saturation when a cast adds fractional bits and rescaling exceeds
@@ -352,6 +358,8 @@ are exactly a multiple of the limb size. In turn, an overflow bug in
 <code class="docutils literal notranslate"><span class="pre">from_float</span></code> for binary64 floating-point is fixed (#1043).</p></li>
 <li><p>Conversion of the minimum signed 64-bit fixed-point value to Python floats
 and NumPy arrays.</p></li>
+<li><p>Floating-point array casts use quantization when a bias change narrows the
+exponent range.</p></li>
 <li><p>Proper nesting using multiple levels of APyTypes contexts.</p></li>
 <li><p>Utility functions <code class="docutils literal notranslate"><span class="pre">fp</span></code> and <code class="docutils literal notranslate"><span class="pre">fx</span></code> automatically detect complex-valued arrays.</p></li>
 <li><p>Correct output bias for logical operations on <code class="docutils literal notranslate"><span class="pre">APyFloat</span></code>.</p></li>
@@ -360,6 +368,7 @@ and NumPy arrays.</p></li>
 documentation for exact expressions.</p></li>
 <li><p>Floating-point cast for values between the largest subnormal and
 the smallest normal value of the destination format.</p></li>
+<li><p>Rounding to the smallest normal value in floating-point array casts.</p></li>
 <li><p>Floating-point addition with mixed formats.</p></li>
 <li><p>Floating-point addition when subnormals are rounded to normals for large mantissas.</p></li>
 <li><p>Overflow handling for floating-point addition with Jamming.</p></li>
