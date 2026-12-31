@@ -1161,10 +1161,10 @@
 </li>
         <li><a href="cpp_api/apytypes_common.html#_CPPv4N25APyFixedAccumulatorOption4bitsE">APyFixedAccumulatorOption::bits (C++ member)</a>
 </li>
-    </ul></td>
-    <td style="width: 33%; vertical-align: top;"><ul>
         <li><a href="cpp_api/apytypes_common.html#_CPPv4N25APyFixedAccumulatorOption8int_bitsE">APyFixedAccumulatorOption::int_bits (C++ member)</a>
 </li>
+    </ul></td>
+    <td style="width: 33%; vertical-align: top;"><ul>
         <li><a href="cpp_api/apytypes_common.html#_CPPv4N25APyFixedAccumulatorOption8overflowE">APyFixedAccumulatorOption::overflow (C++ member)</a>
 </li>
         <li><a href="cpp_api/apytypes_common.html#_CPPv4N25APyFixedAccumulatorOption12quantizationE">APyFixedAccumulatorOption::quantization (C++ member)</a>
@@ -1358,6 +1358,8 @@
         <li><a href="cpp_api/apyfloat.html#_CPPv4NK8APyFloat14cast_to_singleENSt8optionalI16QuantizationModeEE">APyFloat::cast_to_single (C++ function)</a>
 </li>
         <li><a href="cpp_api/apyfloat.html#_CPPv4NK8APyFloat12checked_castENSt7uint8_tENSt7uint8_tE5exp_t16QuantizationMode">APyFloat::checked_cast (C++ function)</a>
+</li>
+        <li><a href="cpp_api/apyfloat.html#_CPPv4N8APyFloat18comparison_integerERKN2nb4int_E">APyFloat::comparison_integer (C++ function)</a>
 </li>
         <li><a href="cpp_api/apyfloat.html#_CPPv4NK8APyFloat13construct_infENSt8optionalIbEE">APyFloat::construct_inf (C++ function)</a>
 </li>
@@ -2303,6 +2305,26 @@
           <li><a href="api/arrayfunctions.html#apytypes.flatten">(in module apytypes)</a>
 </li>
         </ul></li>
+        <li><a href="cpp_api/apyfloat_util.html#_CPPv414float_overflowb5exp_t5man_t16QuantizationMode">float_overflow (C++ function)</a>
+</li>
+        <li><a href="cpp_api/apyfloat_util.html#_CPPv415float_underflowbi16QuantizationMode">float_underflow (C++ function)</a>
+</li>
+        <li><a href="cpp_api/apyfloat_util.html#_CPPv415FloatComparison">FloatComparison (C++ enum)</a>
+</li>
+        <li><a href="cpp_api/apyfloat_util.html#_CPPv4N15FloatComparison2EQE">FloatComparison::EQ (C++ enumerator)</a>
+</li>
+        <li><a href="cpp_api/apyfloat_util.html#_CPPv4N15FloatComparison2GEE">FloatComparison::GE (C++ enumerator)</a>
+</li>
+        <li><a href="cpp_api/apyfloat_util.html#_CPPv4N15FloatComparison2GTE">FloatComparison::GT (C++ enumerator)</a>
+</li>
+        <li><a href="cpp_api/apyfloat_util.html#_CPPv4N15FloatComparison2LEE">FloatComparison::LE (C++ enumerator)</a>
+</li>
+        <li><a href="cpp_api/apyfloat_util.html#_CPPv4N15FloatComparison2LTE">FloatComparison::LT (C++ enumerator)</a>
+</li>
+        <li><a href="cpp_api/apyfloat_util.html#_CPPv4N15FloatComparison2NEE">FloatComparison::NE (C++ enumerator)</a>
+</li>
+        <li><a href="cpp_api/apyfloat_util.html#_CPPv4I_15FloatComparison_NSt6size_tE00E28floating_point_array_compare15ThirdPartyArrayIbERK5ArrayRK3RHSNSt11string_viewE">floating_point_array_compare (C++ function)</a>
+</li>
         <li><a href="cpp_api/apyfloat_util.html#_CPPv4I_Da0E26floating_point_array_logic5ArrayRK5ArrayRK5ArrayNSt11string_viewE">floating_point_array_logic (C++ function)</a>
 </li>
         <li><a href="cpp_api/apyfloat_util.html#_CPPv4I0E24floating_point_array_not5ArrayRK5Array">floating_point_array_not (C++ function)</a>
@@ -2310,6 +2332,8 @@
         <li><a href="cpp_api/apyfloat_util.html#_CPPv4I0E19floating_point_cast12APyFloatDataRK12APyFloatDataRK12APyFloatSpecRK12APyFloatSpec16QuantizationMode19QNTZ_FUNC_SIGNATURE">floating_point_cast (C++ function)</a>
 </li>
         <li><a href="cpp_api/apyfloat_util.html#_CPPv428floating_point_cast_no_quantRK12APyFloatDataRK12APyFloatSpecRK12APyFloatSpec">floating_point_cast_no_quant (C++ function)</a>
+</li>
+        <li><a href="cpp_api/apyfloat_util.html#_CPPv420floating_point_equalRK12APyFloatDataRK12APyFloatSpecRK12APyFloatDataRK12APyFloatSpec">floating_point_equal (C++ function)</a>
 </li>
         <li><a href="cpp_api/apyfloat_util.html#_CPPv426floating_point_from_doubledRK12APyFloatSpecR12APyFloatData">floating_point_from_double (C++ function)</a>
 </li>
@@ -2365,6 +2389,8 @@
 </li>
         <li><a href="cpp_api/apyfloat_util.html#_CPPv4N24FloatingPointDotSchedule9configureERK12APyFloatSpecRK12APyFloatSpecRK12APyFloatSpec16QuantizationModeRKNSt8optionalI25APyFloatAccumulatorOptionEEbb">FloatingPointDotSchedule::configure (C++ function)</a>
 </li>
+    </ul></td>
+    <td style="width: 33%; vertical-align: top;"><ul>
         <li><a href="cpp_api/apyfloat_util.html#_CPPv4N24FloatingPointDotSchedule1fE">FloatingPointDotSchedule::f (C++ member)</a>
 </li>
         <li><a href="cpp_api/apyfloat_util.html#_CPPv4NK24FloatingPointDotSchedule6kernelEv">FloatingPointDotSchedule::kernel (C++ function)</a>
@@ -2377,8 +2403,6 @@
 </li>
         <li><a href="cpp_api/apyfloat_util.html#_CPPv4NK24FloatingPointDotScheduleclEPK12APyFloatDataPK12APyFloatDataP12APyFloatDataNSt6size_tENSt6size_tENSt6size_tE">FloatingPointDotSchedule::operator() (C++ function)</a>
 </li>
-    </ul></td>
-    <td style="width: 33%; vertical-align: top;"><ul>
         <li><a href="cpp_api/apyfloat_util.html#_CPPv4N24FloatingPointDotSchedule12quantizationE">FloatingPointDotSchedule::quantization (C++ member)</a>
 </li>
         <li><a href="cpp_api/apyfloat_util.html#_CPPv4N24FloatingPointDotSchedule6reduceE">FloatingPointDotSchedule::reduce (C++ member)</a>
@@ -2657,8 +2681,6 @@
         </ul></li>
     </ul></td>
     <td style="width: 33%; vertical-align: top;"><ul>
-        <li><a href="cpp_api/apyfloat_util.html#_CPPv426has_wide_mantissa_division">has_wide_mantissa_division (C++ member)</a>
-</li>
         <li><a href="api/apycfixedarray.html#apytypes.APyCFixedArray.hermitian_transpose">hermitian_transpose() (apytypes.APyCFixedArray method)</a>
 
         <ul>
@@ -3431,6 +3453,8 @@
         </ul></li>
         <li><a href="api/arrayfunctions.html#apytypes.shape">shape() (in module apytypes)</a>
 </li>
+        <li><a href="cpp_api/apyfloat_util.html#_CPPv418shift_right_sticky5man_tNSt7int64_tE">shift_right_sticky (C++ function)</a>
+</li>
         <li><a href="api/apyfloat.html#apytypes.APyFloat.sign">sign (apytypes.APyFloat property)</a>
 </li>
         <li><a href="cpp_api/ieee754.html#_CPPv414sign_of_doubled">sign_of_double (C++ function)</a>
@@ -3455,10 +3479,10 @@
 </li>
         <li><a href="cpp_api/apytypes_simd.html#_CPPv4N4simd10vector_addEN9APyBufferI10apy_limb_tE11vector_type14const_iteratorEN9APyBufferI10apy_limb_tE11vector_type14const_iteratorEN9APyBufferI10apy_limb_tE11vector_type8iteratorENSt6size_tE">simd::vector_add (C++ function)</a>
 </li>
-        <li><a href="cpp_api/apytypes_simd.html#_CPPv4N4simd16vector_add_constEN9APyBufferI10apy_limb_tE11vector_type14const_iteratorE10apy_limb_tN9APyBufferI10apy_limb_tE11vector_type8iteratorENSt6size_tE">simd::vector_add_const (C++ function)</a>
-</li>
     </ul></td>
     <td style="width: 33%; vertical-align: top;"><ul>
+        <li><a href="cpp_api/apytypes_simd.html#_CPPv4N4simd16vector_add_constEN9APyBufferI10apy_limb_tE11vector_type14const_iteratorE10apy_limb_tN9APyBufferI10apy_limb_tE11vector_type8iteratorENSt6size_tE">simd::vector_add_const (C++ function)</a>
+</li>
         <li><a href="cpp_api/apytypes_simd.html#_CPPv4N4simd25vector_add_const_even_oddEN9APyBufferI10apy_limb_tE11vector_type14const_iteratorE10apy_limb_t10apy_limb_tN9APyBufferI10apy_limb_tE11vector_type8iteratorENSt6size_tE">simd::vector_add_const_even_odd (C++ function)</a>
 </li>
         <li><a href="cpp_api/apytypes_simd.html#_CPPv4N4simd15vector_any_zeroEN9APyBufferI10apy_limb_tE11vector_type14const_iteratorENSt6size_tE">simd::vector_any_zero (C++ function)</a>
@@ -3847,8 +3871,6 @@
 </li>
     </ul></td>
     <td style="width: 33%; vertical-align: top;"><ul>
-        <li><a href="cpp_api/apyfloat_util.html#_CPPv4N20WordMantissaDivision16bits_below_guardE">WordMantissaDivision::bits_below_guard (C++ member)</a>
-</li>
         <li><a href="cpp_api/apyfloat_util.html#_CPPv4N20WordMantissaDivision6divmodE5man_t5man_ti">WordMantissaDivision::divmod (C++ function)</a>
 </li>
         <li><a href="cpp_api/apyfloat_util.html#_CPPv4N20WordMantissaDivision8mantissaE5man_ti">WordMantissaDivision::mantissa (C++ function)</a>
