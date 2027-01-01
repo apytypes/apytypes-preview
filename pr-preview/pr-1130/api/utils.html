@@ -558,8 +558,13 @@ used together with the other bit-specifier arguments or <cite>force_complex</cit
 <ol class="arabic simple">
 <li><p>Convert argument(s) to float</p></li>
 <li><p>Evaluate function with float argument(s)</p></li>
-<li><p>Convert result back to the same type as the argument</p></li>
+<li><p>Convert the result back to the numeric type of the first argument</p></li>
 </ol>
+<p>For floating-point arguments, the result uses the largest exponent and
+mantissa widths. The exponent bias is the rounded-down average of the
+biases scaled to the result exponent width, as in <a class="reference internal" href="apyfloat.html#apytypes.APyFloat" title="apytypes.APyFloat"><code class="xref py py-class docutils literal notranslate"><span class="pre">APyFloat</span></code></a>
+arithmetic. Mixing fixed- and floating-point arguments emits a warning
+and uses the format of the first argument’s numeric family.</p>
 <p>Hence, there may be numerical issues, but it provides a simple way to
 perform, e.g., <code class="docutils literal notranslate"><span class="pre">sin</span></code>, assuming that it is based on a look-up table.</p>
 <div class="versionadded">

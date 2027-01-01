@@ -376,6 +376,13 @@ active fixed-point cast settings (#1113).</p></li>
 <section id="fixed">
 <h3>Fixed<a class="headerlink" href="#fixed" title="Link to this heading">¶</a></h3>
 <ul class="simple">
+<li><p>Array factories now raise <code class="docutils literal notranslate"><span class="pre">ValueError</span></code> instead of <code class="docutils literal notranslate"><span class="pre">AssertionError</span></code> for
+incomplete floating-point formats. <code class="docutils literal notranslate"><span class="pre">full</span></code> and the <code class="docutils literal notranslate"><span class="pre">*_like</span></code> factories
+reject conflicting fixed-point and floating-point specifiers.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">fn</span></code> now combines floating-point exponent biases using the same rule as
+arithmetic instead of taking the bias of the last floating-point argument.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">moveaxis</span></code> now rejects repeated destination axes, including equivalent
+positive and negative indices.</p></li>
 <li><p>Nesting the same context instance now restores the previous settings at
 each exit, including the floating-point random number generator state.
 Floating-point accumulators inherit the active quantization mode on entry
@@ -383,7 +390,8 @@ rather than at construction when no mode is specified.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">expand_dims</span></code> now raises <code class="docutils literal notranslate"><span class="pre">ValueError</span></code> instead of <code class="docutils literal notranslate"><span class="pre">StopIteration</span></code> for repeated
 axes, including equivalent positive and negative indices.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">full_like</span></code> now inherits the input array’s format, including its exponent
-bias, when no bit specifiers are given.</p></li>
+bias, when no bit specifiers are given. It also honors explicit format
+overrides when filling complex arrays with real values.</p></li>
 <li><p>Constructing an <code class="docutils literal notranslate"><span class="pre">APyCFloat</span></code> from another <code class="docutils literal notranslate"><span class="pre">APyCFloat</span></code> no longer loses
 precision through an intermediate binary64 conversion.</p></li>
 <li><p>Floating-point array factories and unpickling now reject mantissa widths
