@@ -755,18 +755,19 @@ benchmark includes the time to create a fixed-point array from a NumPy array.</p
 <p>The benchmarks use three floating-point formats: <strong>10-bit</strong> (E4M5),
 <strong>44-bit</strong> (E10M33), and <strong>70-bit</strong> (E13M56). Each has one sign bit.
 E denotes the number of exponent bits and M the number of stored mantissa
-bits. All three libraries round to nearest, ties to even.</p>
+bits. All four libraries round to nearest, ties to even.</p>
 <p>The charts show the median time per operation over three timed runs after
 <code class="docutils literal notranslate"><span class="pre">timeit</span></code> selects the loop count. The time axis is logarithmic. In the
 relative charts, the horizontal line marks the APyTypes baseline.
 Unsupported operations are recorded as <code class="docutils literal notranslate"><span class="pre">NaN</span></code> and leave an empty bar position.</p>
 <p class="rubric">Scalars</p>
-<p>The scalar benchmarks compare APyTypes, arpfloat and VeriFloat.
+<p>The scalar benchmarks compare APyTypes, arpfloat, PyMPF and VeriFloat.
 The inputs are the Python floats <code class="docutils literal notranslate"><span class="pre">0.37</span></code> and <code class="docutils literal notranslate"><span class="pre">-1.54</span></code>. Arithmetic uses
 operands already rounded to the target format. Conversion to and from Python
 <code class="docutils literal notranslate"><span class="pre">float</span></code> is timed separately, excluding format setup. For arpfloat, converting
 from a Python float includes creating a binary64 value and casting it to the
-target format.</p>
+target format. For PyMPF, it includes converting the Python float to an
+exact integer ratio and rounding the resulting rational to the target format.</p>
 <img alt="Time per floating-point scalar operation for E4M5, E10M33, and E13M56." class="only-light" src="_images/comparison_float.png" />
 <img alt="Time per floating-point scalar operation for E4M5, E10M33, and E13M56." class="only-dark" src="_images/comparison_float-dark.png" />
 <img alt="Floating-point scalar operation times relative to APyTypes for E4M5, E10M33, and E13M56." class="only-light" src="_images/comparison_float_relative.png" />
@@ -780,8 +781,8 @@ Only the conversion benchmarks include conversion to or from NumPy.</p>
 uses <code class="docutils literal notranslate"><span class="pre">verifloat.matmul</span></code> with a sequential accumulator. Both round each
 product and each running sum to the input format in index order.</p>
 <p>Only APyTypes supports all three array formats. VeriFloat arrays are limited to
-64 bits per element, and arpfloat has no native array type. The E13M56
-panel of the relative chart therefore shows only the APyTypes baseline.</p>
+64 bits per element, and neither arpfloat nor PyMPF has a native array type.
+The E13M56 panel of the relative chart therefore shows only the APyTypes baseline.</p>
 <img alt="Array operation times for APyTypes and VeriFloat in E4M5 and E10M33, and APyTypes alone in E13M56." class="only-light" src="_images/comparison_float_array.png" />
 <img alt="Array operation times for APyTypes and VeriFloat in E4M5 and E10M33, and APyTypes alone in E13M56." class="only-dark" src="_images/comparison_float_array-dark.png" />
 <img alt="Array operation times relative to APyTypes for E4M5, E10M33, and E13M56, with unsupported results left blank." class="only-light" src="_images/comparison_float_array_relative.png" />
