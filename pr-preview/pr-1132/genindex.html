@@ -1835,13 +1835,15 @@
         </ul></li>
         <li><a href="cpp_api/broadcast.html#_CPPv416BroadcastStrides">BroadcastStrides (C++ class)</a>
 </li>
-        <li><a href="cpp_api/broadcast.html#_CPPv4N16BroadcastStrides16BroadcastStridesERKNSt6vectorINSt6size_tEEENSt6size_tE">BroadcastStrides::BroadcastStrides (C++ function)</a>
+        <li><a href="cpp_api/broadcast.html#_CPPv4N16BroadcastStrides16BroadcastStridesERKNSt6vectorINSt6size_tEEERKNSt6vectorINSt6size_tEEE">BroadcastStrides::BroadcastStrides (C++ function)</a>
 </li>
         <li><a href="cpp_api/broadcast.html#_CPPv4NK16BroadcastStrides5innerEv">BroadcastStrides::inner (C++ function)</a>
 </li>
-        <li><a href="cpp_api/broadcast.html#_CPPv4NK16BroadcastStrides10row_offsetENSt6size_tERKNSt6vectorINSt6size_tEEE">BroadcastStrides::row_offset (C++ function)</a>
+        <li><a href="cpp_api/broadcast.html#_CPPv4N16BroadcastStrides10inner_stepE">BroadcastStrides::inner_step (C++ member)</a>
 </li>
-        <li><a href="cpp_api/broadcast.html#_CPPv4N16BroadcastStrides7stridesE">BroadcastStrides::strides (C++ member)</a>
+        <li><a href="cpp_api/broadcast.html#_CPPv4N16BroadcastStrides8next_rowEv">BroadcastStrides::next_row (C++ function)</a>
+</li>
+        <li><a href="cpp_api/broadcast.html#_CPPv4N16BroadcastStrides4rowsE">BroadcastStrides::rows (C++ member)</a>
 </li>
     </ul></td>
   </tr></table>
@@ -2369,7 +2371,7 @@
 </li>
         <li><a href="cpp_api/apyfloat_util.html#_CPPv4N21FloatComparisonFormat10hidden_oneE">FloatComparisonFormat::hidden_one (C++ member)</a>
 </li>
-        <li><a href="cpp_api/apyfloat_util.html#_CPPv4NK21FloatComparisonFormat3keyERK12APyFloatData">FloatComparisonFormat::key (C++ function)</a>
+        <li><a href="cpp_api/apyfloat_util.html#_CPPv4NK21FloatComparisonFormat3keyERK12APyFloatData">FloatComparisonFormat::key (C++ function)</a>, <a href="cpp_api/apyfloat_util.html#_CPPv4NK21FloatComparisonFormat3keyERK18FloatComparisonKey">[1]</a>
 </li>
         <li><a href="cpp_api/apyfloat_util.html#_CPPv4N21FloatComparisonFormat7max_expE">FloatComparisonFormat::max_exp (C++ member)</a>
 </li>
@@ -2439,11 +2441,19 @@
 </li>
         <li><a href="cpp_api/apyfloat_util.html#_CPPv4N20FloatingPointDivider11RES_MAX_EXPE">FloatingPointDivider::RES_MAX_EXP (C++ member)</a>
 </li>
+        <li><a href="cpp_api/apyfloat_util.html#_CPPv4N20FloatingPointDivider5roundE">FloatingPointDivider::round (C++ member)</a>
+</li>
+        <li><a href="cpp_api/apyfloat_util.html#_CPPv4N20FloatingPointDivider8same_rneE">FloatingPointDivider::same_rne (C++ member)</a>
+</li>
     </ul></td>
     <td style="width: 33%; vertical-align: top;"><ul>
+        <li><a href="cpp_api/apyfloat_util.html#_CPPv4N20FloatingPointDivider5shiftE">FloatingPointDivider::shift (C++ member)</a>
+</li>
         <li><a href="cpp_api/apyfloat_util.html#_CPPv4N20FloatingPointDivider9src1_specE">FloatingPointDivider::src1_spec (C++ member)</a>
 </li>
         <li><a href="cpp_api/apyfloat_util.html#_CPPv4N20FloatingPointDivider9src2_specE">FloatingPointDivider::src2_spec (C++ member)</a>
+</li>
+        <li><a href="cpp_api/apyfloat_util.html#_CPPv4N20FloatingPointDivider4wideE">FloatingPointDivider::wide (C++ member)</a>
 </li>
         <li><a href="cpp_api/apyfloat_util.html#_CPPv4I0_NSt6size_tEE24FloatingPointDotSchedule">FloatingPointDotSchedule (C++ class)</a>
 </li>
@@ -3591,8 +3601,6 @@
 </li>
         <li><a href="cpp_api/apytypes_simd.html#_CPPv4N4simd10vector_addEN9APyBufferI10apy_limb_tE11vector_type14const_iteratorEN9APyBufferI10apy_limb_tE11vector_type14const_iteratorEN9APyBufferI10apy_limb_tE11vector_type8iteratorENSt6size_tE">simd::vector_add (C++ function)</a>
 </li>
-    </ul></td>
-    <td style="width: 33%; vertical-align: top;"><ul>
         <li><a href="cpp_api/apytypes_simd.html#_CPPv4N4simd16vector_add_constEN9APyBufferI10apy_limb_tE11vector_type14const_iteratorE10apy_limb_tN9APyBufferI10apy_limb_tE11vector_type8iteratorENSt6size_tE">simd::vector_add_const (C++ function)</a>
 </li>
         <li><a href="cpp_api/apytypes_simd.html#_CPPv4N4simd25vector_add_const_even_oddEN9APyBufferI10apy_limb_tE11vector_type14const_iteratorE10apy_limb_t10apy_limb_tN9APyBufferI10apy_limb_tE11vector_type8iteratorENSt6size_tE">simd::vector_add_const_even_odd (C++ function)</a>
@@ -3605,6 +3613,8 @@
 </li>
         <li><a href="cpp_api/apytypes_simd.html#_CPPv4N4simd10vector_mulEN9APyBufferI10apy_limb_tE11vector_type14const_iteratorEN9APyBufferI10apy_limb_tE11vector_type14const_iteratorEN9APyBufferI10apy_limb_tE11vector_type8iteratorENSt6size_tEi">simd::vector_mul (C++ function)</a>
 </li>
+    </ul></td>
+    <td style="width: 33%; vertical-align: top;"><ul>
         <li><a href="cpp_api/apytypes_simd.html#_CPPv4N4simd18vector_mul_complexEN9APyBufferI10apy_limb_tE11vector_type14const_iteratorEN9APyBufferI10apy_limb_tE11vector_type14const_iteratorEN9APyBufferI10apy_limb_tE11vector_type8iteratorENSt6size_tEi">simd::vector_mul_complex (C++ function)</a>
 </li>
         <li><a href="cpp_api/apytypes_simd.html#_CPPv4N4simd24vector_mul_complex_constEN9APyBufferI10apy_limb_tE11vector_type14const_iteratorE10apy_limb_t10apy_limb_tN9APyBufferI10apy_limb_tE11vector_type8iteratorENSt6size_tEi">simd::vector_mul_complex_const (C++ function)</a>
@@ -3672,6 +3682,30 @@
         <li><a href="api/quantizationoverflow.html#apytypes.QuantizationMode.STOCH_EQUAL">STOCH_EQUAL (apytypes.QuantizationMode attribute)</a>
 </li>
         <li><a href="api/quantizationoverflow.html#apytypes.QuantizationMode.STOCH_WEIGHTED">STOCH_WEIGHTED (apytypes.QuantizationMode attribute)</a>
+</li>
+        <li><a href="cpp_api/apytypes_util.html#_CPPv416StridedTraversal">StridedTraversal (C++ class)</a>
+</li>
+        <li><a href="cpp_api/apytypes_util.html#_CPPv4N16StridedTraversal8add_axisENSt6size_tENSt6size_tE">StridedTraversal::add_axis (C++ function)</a>
+</li>
+        <li><a href="cpp_api/apytypes_util.html#_CPPv4N16StridedTraversal4axesE">StridedTraversal::axes (C++ member)</a>
+</li>
+        <li><a href="cpp_api/apytypes_util.html#_CPPv4N16StridedTraversal4AxisE">StridedTraversal::Axis (C++ struct)</a>
+</li>
+        <li><a href="cpp_api/apytypes_util.html#_CPPv4N16StridedTraversal4Axis5indexE">StridedTraversal::Axis::index (C++ member)</a>
+</li>
+        <li><a href="cpp_api/apytypes_util.html#_CPPv4N16StridedTraversal4Axis6lengthE">StridedTraversal::Axis::length (C++ member)</a>
+</li>
+        <li><a href="cpp_api/apytypes_util.html#_CPPv4N16StridedTraversal4Axis6rewindE">StridedTraversal::Axis::rewind (C++ member)</a>
+</li>
+        <li><a href="cpp_api/apytypes_util.html#_CPPv4N16StridedTraversal4Axis4stepE">StridedTraversal::Axis::step (C++ member)</a>
+</li>
+        <li><a href="cpp_api/apytypes_util.html#_CPPv4N16StridedTraversal4nextEv">StridedTraversal::next (C++ function)</a>
+</li>
+        <li><a href="cpp_api/apytypes_util.html#_CPPv4N16StridedTraversal8positionE">StridedTraversal::position (C++ member)</a>
+</li>
+        <li><a href="cpp_api/apytypes_util.html#_CPPv4N16StridedTraversal16StridedTraversalENSt6size_tE">StridedTraversal::StridedTraversal (C++ function)</a>
+</li>
+        <li><a href="cpp_api/apytypes_util.html#_CPPv4N16StridedTraversal18trim_outer_repeatsEv">StridedTraversal::trim_outer_repeats (C++ function)</a>
 </li>
         <li><a href="cpp_api/apytypes_util.html#_CPPv418strides_from_shapeRKNSt6vectorINSt6size_tEEENSt6size_tE">strides_from_shape (C++ function)</a>
 </li>
